@@ -1,9 +1,7 @@
-└── agent_backends.py            # MultiSdkReviewEngine (Antigravity, Claude, OpenAI, Host Chat)
 <p align="center">
   <img width="640" height="360" alt="gg Medium" src="https://github.com/user-attachments/assets/a6648134-8302-4bde-9848-b0859b2706d8" />
 </p>
 
-# mobile-ui-galaxy-gass
 <img width="1280" height="652" alt="screens" src="https://github.com/user-attachments/assets/51f208d5-cd71-4052-85b2-9d3ea8902818" />
 
 An interactive Android design and preview canvas mounted directly inside your AI side panel.
